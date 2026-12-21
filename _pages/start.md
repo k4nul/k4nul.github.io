@@ -1,5 +1,5 @@
 ---
-title: "Start Here"
+title: "시작하기"
 layout: single
 permalink: /start-here/
 description: "AI coding agent 운영, Rust/DevOps 기반, 보안 분석 관점으로 K4NUL 블로그를 처음 읽는 문제별 경로"
