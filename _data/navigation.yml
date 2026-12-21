@@ -12,6 +12,8 @@ main:
     url: /devops/
   - title: "Start Here"
     url: /start-here/
+  - title: "Tools"
+    url: /tools/
   - title: "About"
     url: /about/
 
@@ -28,6 +30,8 @@ main_en:
     url: /en/development/devops/
   - title: "Start Here"
     url: /en/start/
+  - title: "Tools"
+    url: /en/tools/
   - title: "About"
     url: /en/about/
 
@@ -52,6 +56,8 @@ sections:
         url: /tags/
       - title: "검색"
         url: /search/
+      - title: "도구"
+        url: /tools/
       - title: "소개"
         url: /about/
       - title: "문의"
@@ -80,6 +86,8 @@ sections_en:
         url: /en/tags/
       - title: "Search"
         url: /en/search/
+      - title: "Tools"
+        url: /en/tools/
       - title: "About"
         url: /en/about/
       - title: "Contact"
