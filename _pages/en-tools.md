@@ -20,3 +20,8 @@ A collection of browser-local tool hubs run by K4NUL. Every tool runs directly i
 - **[text.k4nul.com](https://text.k4nul.com)**: Character counter for Korean cover letters, text diff, QR codes, password generator, and UTM builder.
 - **[study.k4nul.com](https://study.k4nul.com)**: Pomodoro timer, white noise, flashcards, Anki, and OMR answer sheets.
 - **[convert.k4nul.com](https://convert.k4nul.com)**: Multi-timezone, clothing size, cooking unit, DPI, and WCAG contrast converters.
+
+## Web Services
+
+- **[equity.k4nul.com](https://equity.k4nul.com)**: A free dashboard of financials, filings, and macro context for US-listed companies, built on SEC EDGAR, FRED, and Federal Reserve public data.
+- **[fanpick.k4nul.com](https://fanpick.k4nul.com)**: An unofficial Korean-language voting service showing how many fans plan to attend concerts, festivals, sports, and esports events.

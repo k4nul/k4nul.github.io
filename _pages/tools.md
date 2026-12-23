@@ -20,3 +20,8 @@ K4NUL이 운영하는 브라우저 로컬 도구 허브 모음입니다. 각 도
 - **[text.k4nul.com](https://text.k4nul.com)**: 자소서 글자수 세기, 텍스트 Diff, QR 코드, 비밀번호 생성, UTM 링크 생성 도구입니다.
 - **[study.k4nul.com](https://study.k4nul.com)**: 뽀모도로 타이머, 백색소음, 암기카드, Anki, OMR 답안지 등 학습 도구입니다.
 - **[convert.k4nul.com](https://convert.k4nul.com)**: 다중 타임존, 의류 사이즈, 요리 단위, DPI, WCAG 대비 등 각종 변환 도구입니다.
+
+## 웹 서비스
+
+- **[equity.k4nul.com](https://equity.k4nul.com)**: SEC EDGAR 공시와 FRED·연준 공개 데이터로 미국 상장 기업의 재무·공시·거시 맥락을 보여주는 무료 대시보드입니다.
+- **[fanpick.k4nul.com](https://fanpick.k4nul.com)**: 콘서트, 축제, 스포츠·eSports 경기의 팬 참석 의향을 모아 보여주는 비공식 투표 서비스입니다.
